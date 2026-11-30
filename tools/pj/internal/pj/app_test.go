@@ -14,6 +14,23 @@ func TestRunInitProvisionsFieldsAndRefreshesCache(t *testing.T) {
 
 	configPath := filepath.Join(t.TempDir(), "config.json")
 	cachePath := filepath.Join(t.TempDir(), "cache.json")
+	repoOptions, err := deriveWorkspaceRepoOptions(&Cache{
+		Project: ProjectRef{Owner: "yoskeoka"},
+	}, cachePath)
+	if err != nil {
+		t.Fatalf("derive workspace repo options: %v", err)
+	}
+	refreshedFields := compatibleWorkflowFields()
+	for _, schema := range workflowFieldSchemasForCache(&Cache{RepoOptions: repoOptions}) {
+		if schema.Name != fieldRepo {
+			continue
+		}
+		repoField := refreshedFields[fieldRepo]
+		repoField.Options = optionIDs(schema.Options)
+		refreshedFields[fieldRepo] = repoField
+		break
+	}
+
 	client := &stubProjectClient{
 		ensureProjectRef: ProjectRef{
 			Owner:         "yoskeoka",
@@ -43,14 +60,14 @@ func TestRunInitProvisionsFieldsAndRefreshesCache(t *testing.T) {
 					ProjectID:     "proj-1",
 					Title:         canonicalProjectTitle,
 				},
-				Fields: compatibleWorkflowFields(),
+				Fields: refreshedFields,
 			},
 		},
 		provisionCreated: true,
 	}
 
 	var stdout strings.Builder
-	err := appWithClient(client).runInit([]string{
+	err = appWithClient(client).runInit([]string{
 		"--config", configPath,
 		"--cache", cachePath,
 		"--owner", "yoskeoka",
