@@ -45,7 +45,7 @@ The workflow depends on these GitHub Project fields:
 
 Provisioning MUST be idempotent for an already-compatible board; later `pj init` runs must reuse existing compatible fields instead of creating duplicates.
 
-The canonical `Workspace Repo` option display values for the current workspace are the basenames of those setup-derived repositories, including `vibe-coding-workspace`, `ww`, `ai-arena`, `reversi-adventure`, `vim-learning-game`, and `envdiff`.
+The canonical `Workspace Repo` option display values for the current workspace are the basenames of those setup-derived repositories, including `vibe-coding-workspace`, `ww`, `ai-arena`, `reversi-adventure`, `reversi-ai-arena`, `dungeon-game-ai-arena`, `vim-learning-game`, and `envdiff`.
 
 The local cache MUST include ordered enriched repo metadata so operators can resolve `--repo` by display basename, `owner/repo`, `github.com/owner/repo`, unique prefix, or stable integer index without depending on GitHub's display labels alone.
 
