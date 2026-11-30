@@ -8,6 +8,9 @@ name: check-pj
       - docs/specs/github-projects-task-cli.md
       - .github/workflows/check-pj.yml
 
+permissions:
+  contents: read
+
 jobs:
   check-pj:
     runs-on: ubuntu-latest
