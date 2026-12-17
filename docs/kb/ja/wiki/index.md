@@ -1,6 +1,6 @@
 ---
 title: ワークスペースナレッジベース
-last_reviewed: 2026-05-19
+last_reviewed: 2026-12-17
 status: seed
 sources: []
 ---
@@ -31,6 +31,7 @@ sources: []
 
 - [agent-sprite-forge](tools/agent-sprite-forge.md)
 - [godot](tools/godot.md)
+- [talos-engine](tools/talos-engine.md)
 - [next2d](tools/next2d.md)
 - [phaser](tools/phaser.md)
 - [slopless](tools/slopless.md)
@@ -48,6 +49,7 @@ sources: []
 
 ## 最近の更新
 
+- 2026-12-17: Talos Engine のローンチ投稿と公式 product page を AI 主導のゲームエンジン候補として watch 登録。専用ページを追加し、Godot と AI game development に beta、platform、license、未検証 benchmark の注意点を反映した
 - 2026-11-28: CubePart、Claude Code Game Studios、Kenney、React `useActionState` 記事を取り込み、AI game development を更新し、検証上の注意を含む React Form Actions ページを追加した
 
 - 2026-04-11: `LLM Knowledge Base` 参照、deployment 指針、Phaser / game-development 関連の初期ページで KB を立ち上げた

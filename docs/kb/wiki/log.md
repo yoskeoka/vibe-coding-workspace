@@ -1,12 +1,13 @@
 ---
 title: Knowledge Base Log
-last_reviewed: 2026-05-19
+last_reviewed: 2026-12-17
 status: seed
 sources: []
 ---
 
 # Knowledge Base Log
 
+- 2026-12-17: added Talos Engine's launch post and official product pages as a watch-level AI-led game-engine candidate; created a tool page and linked it from Godot and AI game-development guidance, preserving the early-beta, platform, license, and unverified benchmark caveats
 - 2026-11-28: added CubePart, Claude Code Game Studios, Kenney, and BRSF's React `useActionState` article; checked the React examples against official docs, created a React Form Actions topic, and refreshed AI game-development guidance
 
 - 2026-04-11: seeded `docs/kb/` with schema, ingest guide, initial source notes, topic pages, project pages, tool pages, MkDocs config, and Pages publishing workflow
