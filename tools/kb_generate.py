@@ -67,6 +67,7 @@ NAV_PATHS = {
         "wiki/tools/agent-sprite-forge.md",
         "wiki/tools/phaser.md",
         "wiki/tools/godot.md",
+        "wiki/tools/talos-engine.md",
         "wiki/tools/next2d.md",
         "wiki/tools/slopless.md",
     ],

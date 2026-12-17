@@ -1,6 +1,6 @@
 ---
 title: Workspace Knowledge Base
-last_reviewed: 2026-05-19
+last_reviewed: 2026-12-17
 status: seed
 sources: []
 ---
@@ -31,6 +31,7 @@ This is the compiled wiki for `vibe-coding-workspace`.
 
 - [agent-sprite-forge](tools/agent-sprite-forge.md)
 - [godot](tools/godot.md)
+- [talos-engine](tools/talos-engine.md)
 - [next2d](tools/next2d.md)
 - [phaser](tools/phaser.md)
 - [slopless](tools/slopless.md)
@@ -48,6 +49,7 @@ This is the compiled wiki for `vibe-coding-workspace`.
 
 ## Recent ingests
 
+- 2026-12-17: added Talos Engine's launch post and official product pages as a watch-level AI-led game-engine candidate; created a tool page and linked it from Godot and AI game-development guidance with beta, platform, license, and benchmark caveats
 - 2026-11-28: added CubePart, Claude Code Game Studios, Kenney, and a React `useActionState` article; updated AI game-development guidance and added a React Form Actions topic with verification notes
 
 - 2026-04-11: seeded the knowledge base with LLM Knowledge Base references, deployment guidance, and Phaser/game-development references

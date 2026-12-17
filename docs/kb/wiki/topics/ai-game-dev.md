@@ -1,6 +1,6 @@
 ---
 title: AI-Assisted Game Development
-last_reviewed: 2026-05-19
+last_reviewed: 2026-12-17
 status: seed
 sources:
   - ../../sources/2026/2026-03-10-munimaru-component-oriented-gameplay.md
@@ -15,6 +15,8 @@ sources:
   - ../../sources/2026/2026-11-28-cubepart-open-vocabulary-3d-generator.md
   - ../../sources/2026/2026-11-28-donchitos-claude-code-game-studios.md
   - ../../sources/2026/2026-11-28-kenney-game-assets.md
+  - ../../sources/2026/2026-12-17-sean-pinnock-talos-engine-launch.md
+  - ../../sources/2026/2026-12-17-talos-engine-official-site.md
   - ../../sources/2026/2026-05-30-npaka-codex-agent-sprite-forge-action-game.md
 ---
 
@@ -41,6 +43,7 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - `Claude Code Game Studios` turns a short design conversation into a reviewable brief, a browser prototype, and explicit automated-check / human-play handoff evidence. Its own notes qualify the maturity of its engine routes.
 - `CubePart` is a research reference for prompt-and-schema-driven multi-part 3D assets that can map to animation and scripted behavior; validate the research artifact and available implementation before treating it as a production pipeline.
 - `Kenney` provides a broad catalog of free game assets, tools, and starter kits for rapid prototyping. Confirm the license for each asset pack before shipping.
+- `Talos Engine` is a watch-level engine candidate for agent-led game development: deterministic replay, headless parallel runs, and engine-inspection tools are intended to shorten the agent's edit-test loop. Its launch benchmarks are author-reported, and the current invite-only beta, beta-marked 2D features, limited export targets, and non-public source should be checked against each project's needs.
 - npaka's Phaser action-game walkthrough adds a concrete iteration sequence from image-guided generation through level geometry, enemies, UI, a map editor, and audio. It highlights checking editor/runtime parity and save behavior, and reviewing generated walk cycles for repeated leading-foot poses.
 
 ## Reusable pattern
@@ -70,6 +73,7 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 
 - [phaser](../tools/phaser.md)
 - [godot](../tools/godot.md)
+- [talos-engine](../tools/talos-engine.md)
 - [next2d](../tools/next2d.md)
 - [agent-sprite-forge](../tools/agent-sprite-forge.md)
 - [reversi-adventure](../projects/reversi-adventure.md)
