@@ -1,6 +1,6 @@
 ---
 title: AI 補助ゲーム開発
-last_reviewed: 2026-05-19
+last_reviewed: 2026-12-17
 status: seed
 sources:
   - ../../sources/2026/2026-03-10-munimaru-component-oriented-gameplay.md
@@ -15,6 +15,8 @@ sources:
   - ../../sources/2026/2026-11-28-cubepart-open-vocabulary-3d-generator.md
   - ../../sources/2026/2026-11-28-donchitos-claude-code-game-studios.md
   - ../../sources/2026/2026-11-28-kenney-game-assets.md
+  - ../../sources/2026/2026-12-17-sean-pinnock-talos-engine-launch.md
+  - ../../sources/2026/2026-12-17-talos-engine-official-site.md
 ---
 
 # AI 補助ゲーム開発
@@ -40,6 +42,7 @@ sources:
 - `Claude Code Game Studios` は短い設計対話から確認可能な brief と browser prototype を作り、自動チェックと人間によるプレイを分けて引き渡す template workflow である。engine 経路の成熟度については project 自身の評価範囲も確認する。
 - `CubePart` は prompt と part schema から複数パーツの3D素材を作り、animation や scripted behavior につなげる研究例である。production pipeline とみなす前に論文・実装の利用可能性を確認する。
 - `Kenney` は prototype 用の無料 game asset、tool、starter kit のカタログを提供する。公開する素材は個別 pack の license を確認する。
+- `Talos Engine` は agent 主導の game 開発向け watch 段階の engine 候補である。決定論的 replay、headless 並列実行、engine 内部の確認 tool により、agent の edit-test loop を短くする狙いがある。ローンチ時の benchmark は作者の報告であり、現行の招待制 beta、beta 表示の2D feature、限定的な export target、非公開 source が各 project の要件に合うかを確認する。
 
 ## 再利用できるパターン
 
@@ -68,6 +71,7 @@ sources:
 
 - [phaser](../tools/phaser.md)
 - [godot](../tools/godot.md)
+- [talos-engine](../tools/talos-engine.md)
 - [next2d](../tools/next2d.md)
 - [agent-sprite-forge](../tools/agent-sprite-forge.md)
 - [reversi-adventure](../projects/reversi-adventure.md)
