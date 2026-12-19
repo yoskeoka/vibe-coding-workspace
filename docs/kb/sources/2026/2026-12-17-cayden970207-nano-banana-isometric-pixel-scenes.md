@@ -19,15 +19,15 @@ related_pages:
 
 ## Summary
 
-Cayden shares an open-source workflow for making 2D isometric pixel scenes. It uses Nano Banana 3 and an AI coding agent. The linked article breaks the work into stages:
+Cayden shares a free Skill for making 2D isometric pixel scenes. It uses Nano Banana 3 with an AI coding agent. The linked article splits the work into stages:
 
-1. Build a 3D greybox. Set the view, shape, scale, walk paths, depth, and foreground blockers before making art. The latest article uses a browser based Three.js template, so Blender is optional.
-2. Draw one small style seed and review it. Then expand the scene. This lets users pick a style before they pay for more image runs.
-3. Build the scene from high resolution tiles that overlap. Align the tiles and fix their seams. The article uses edge guards, dynamic programming to join tiles, and local seam fixes.
-4. Keep the base image read-only. Put changeable furniture on separate binary-alpha patches. This lets users swap a prop without repainting the floor.
-5. Add character sprites, moving water, navigation, and occlusion data. Export the scene layers to a game engine.
+1. Build a 3D greybox. Set view, shape, scale, walk paths, depth, and blockers before making art. The latest version has a Three.js template that runs in a browser. Blender is optional.
+2. Draw one small style seed. Review it, then grow the scene. This sets the look before more image runs.
+3. Build the scene from high-res tiles that overlap. Align them and fix seams. The article uses edge guards, dynamic programming, and local seam fixes.
+4. Lock the base image as read-only. Put furniture on separate binary-alpha patches. Swap props without repainting the floor.
+5. Add character sprites, moving water, navigation, and occlusion data. Export the layers for a game engine.
 
-The author's [scene Skill repo](https://github.com/cayden970207/nb3-pixel-scene-craft) gives this install command: `npx skills add cayden970207/nb3-pixel-scene-craft`. It lists Antigravity, Claude Code, Cursor, and Codex as supported agents. The [Pixel Barista collection](https://github.com/cayden970207/pixel-barista) groups this tool with the author's character, water, and other pixel-art Skills. The article says its original art assets use CC0 and its tools and docs use MIT. Check the current license files before reuse.
+Install the [scene Skill repo](https://github.com/cayden970207/nb3-pixel-scene-craft) with `npx skills add cayden970207/nb3-pixel-scene-craft`. Its README lists Antigravity, Claude Code, Cursor, and Codex. The [Pixel Barista collection](https://github.com/cayden970207/pixel-barista) groups it with character, water, and other pixel-art Skills. The article says original art assets use CC0. Its tools and docs use MIT. Check license files before reuse.
 
 ## Workspace relevance
 
