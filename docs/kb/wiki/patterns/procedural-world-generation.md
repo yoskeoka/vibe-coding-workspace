@@ -19,6 +19,10 @@ Store a compact, versioned set of rules and seeds that can create a world. Separ
 - **Chunk streaming:** Divide the world into loadable regions and prepare nearby chunks around the player. Check that generation is deterministic across chunk boundaries and that load/unload behavior fits the memory budget.
 - **Semantic authoring:** An LLM can propose themes, events, and regional constraints. Serialize and validate these outputs before a deterministic generator consumes them.
 
+## Implementations to inspect
+
+The source post points to [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse), [FastNoiseLite](https://github.com/Auburn/FastNoiseLite), and [Voxel Tools for Godot](https://github.com/Zylann/godot_voxel) as concrete research starting points. Check each repository's current capabilities and license before adopting it.
+
 ## A small experiment
 
 Begin with a fixed generator version and parameters, a reproducible seed, one terrain layer, chunk loading, a simple resource rule, and a reachability check. For each seed, verify:

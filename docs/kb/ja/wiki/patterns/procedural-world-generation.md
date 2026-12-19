@@ -19,6 +19,10 @@ version を付けた少量の rule と seed から world を生成できるよ�
 - **Chunk streaming:** world を読み込み可能な区画に分け、player の近くの chunk を準備する。chunk 境界をまたいでも生成が決定論的であること、load / unload が memory budget に収まることを確認する。
 - **意味の設計:** LLM は theme、event、地域制約を提案できる。その出力を保存・検証してから、決定論的な generator に渡す。
 
+## 確認する実装例
+
+出典の投稿は、具体的な調査対象として [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse)、[FastNoiseLite](https://github.com/Auburn/FastNoiseLite)、[Godot 向け Voxel Tools](https://github.com/Zylann/godot_voxel) を挙げている。採用前に各 repository の現時点の機能と license を確認する。
+
 ## 小さな実験
 
 generator の version と parameter を固定し、再現可能な seed、単一の地形 layer、chunk load、簡単な資源配置 rule、到達可能性 check から始める。各 seed について次を確認する。
