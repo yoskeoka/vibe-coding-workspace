@@ -15,23 +15,23 @@ related_pages:
   - ../../wiki/topics/pixel-art-ui.md
 ---
 
-# Cayden's Nano Banana 3 isometric pixel-scene Skill
+# Cayden's Nano Banana 3 isometric pixel-scene skill
 
 ## Summary
 
-Cayden announces an open-source workflow for making detailed 2D isometric pixel scenes with Nano Banana 3 and an AI coding agent. The linked article describes a staged production pipeline rather than one-shot image generation:
+Cayden shares an open-source workflow for making 2D isometric pixel scenes. It uses Nano Banana 3 and an AI coding agent. The linked article breaks the work into stages:
 
-1. Build a 3D greybox to lock perspective, geometry, scale, walkable areas, depth and foreground occlusion before generating art. The current article describes a browser-based Three.js template intended to avoid requiring Blender for this step.
-2. Generate and review one small style seed before expanding the whole scene, so the user can settle the visual direction before spending more image generations.
-3. Expand the scene from that seed in overlapping high-resolution tiles, then align and repair seams. The article describes edge protection, dynamic-programming restitching, and localized seam bridging.
-4. Keep a read-only clean background and place changeable furniture on separate binary-alpha patches, so a local asset change does not require repainting the floor.
-5. Add compatible character sprites, animated pixel water, navigation and occlusion data, then export scene layers for an engine.
+1. Build a 3D greybox. Set the view, shape, scale, walk paths, depth, and foreground blockers before making art. The latest article uses a browser based Three.js template, so Blender is optional.
+2. Draw one small style seed and review it. Then expand the scene. This lets users pick a style before they pay for more image runs.
+3. Build the scene from high resolution tiles that overlap. Align the tiles and fix their seams. The article uses edge guards, dynamic programming to join tiles, and local seam fixes.
+4. Keep the base image read-only. Put changeable furniture on separate binary-alpha patches. This lets users swap a prop without repainting the floor.
+5. Add character sprites, moving water, navigation, and occlusion data. Export the scene layers to a game engine.
 
-The author's [scene Skill repository](https://github.com/cayden970207/nb3-pixel-scene-craft) includes a `npx skills add cayden970207/nb3-pixel-scene-craft` install path for Antigravity, Claude Code, Cursor, and Codex. The related [Pixel Barista collection](https://github.com/cayden970207/pixel-barista) groups it with the author's character, water, and other pixel-art Skills. The article describes CC0 terms for original style templates and assets and MIT for the scripts and documentation; check the repository's current license files before reuse.
+The author's [scene Skill repo](https://github.com/cayden970207/nb3-pixel-scene-craft) gives this install command: `npx skills add cayden970207/nb3-pixel-scene-craft`. It lists Antigravity, Claude Code, Cursor, and Codex as supported agents. The [Pixel Barista collection](https://github.com/cayden970207/pixel-barista) groups this tool with the author's character, water, and other pixel-art Skills. The article says its original art assets use CC0 and its tools and docs use MIT. Check the current license files before reuse.
 
 ## Workspace relevance
 
-The durable idea is to separate geometry and runtime data from generated pixel texture: decide collision, navigation, scale, occlusion, and scene layers before polishing art. The staged seed review and local patch workflow also limit expensive re-generation and reduce damage to neighboring pixels. The author explicitly describes the Skill as imperfect and requiring visual review, so treat its quality and compatibility claims as a project to inspect rather than a guarantee.
+Separate geometry and game data from generated pixel art. Set collision, navigation, scale, and scene layers before art polish. Review the small seed first. Use local patches to reduce reruns and protect nearby pixels. The author says the Skill has gaps and needs visual review. Check its quality and compatibility before reuse.
 
 ## Source
 

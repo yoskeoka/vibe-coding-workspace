@@ -48,9 +48,9 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - `Kenney` provides a broad catalog of free game assets, tools, and starter kits for rapid prototyping. Confirm the license for each asset pack before shipping.
 - `Talos Engine` is a watch-level engine candidate for agent-led game development: deterministic replay, headless parallel runs, and engine-inspection tools are intended to shorten the agent's edit-test loop. Its launch benchmarks are author-reported, and the current invite-only beta, beta-marked 2D features, limited export targets, and non-public source should be checked against each project's needs.
 - npaka's Phaser action-game walkthrough adds a concrete iteration sequence from image-guided generation through level geometry, enemies, UI, a map editor, and audio. It highlights checking editor/runtime parity and save behavior, and reviewing generated walk cycles for repeated leading-foot poses.
-- Maxdkhye's procedural-world-generation post separates semantic world design from repeatable terrain, layout, and chunk loading; keep seeds and parameters fixed and test reachability and chunk seams before scaling up.
-- Cayden's Nano Banana 3 scene Skill turns a 3D greybox into iteratively generated, tiled pixel art with navigation, occlusion, and patchable furniture layers. Inspect its output and license before reuse.
-- Re7_AI's Godot HD-2D walkthrough connects agent-written code, generated sprites, Blender MCP modeling, and Godot integration. Its four project records (spec, asset map, task list, and progress log) are reusable context anchors; the two-day result is self-reported.
+- Maxdkhye's world-generation post pairs world design with repeatable map rules. Fix seeds and settings. Test path access and chunk edges before growing the map.
+- Cayden's Nano Banana 3 scene Skill uses a 3D greybox to make tiled pixel art. It keeps path, depth, and replaceable furniture data. Check the result and license before reuse.
+- Re7_AI's Godot HD-2D walkthrough joins AI-written code, generated sprites, Blender MCP, and Godot. Four project files help each agent session: a spec, asset map, task list, and progress log. The two-day claim comes from the author.
 
 ## Reusable pattern
 
@@ -65,7 +65,7 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - For narrative-heavy prototypes, keep the authoring loop plain-text-searchable and add automated checks before launch. `Ink` is the concrete reference from `Esoteric Ebb`, with `Yarn Spinner`, `Arcweave`, and `articy:draft` worth comparing.
 - For asset-starved prototypes, treat `generate -> local cleanup -> engine export` as its own milestone. Fast asset generation only helps if the outputs can actually enter the runtime without manual salvage work.
 - Choose pre-made assets, generated 2D/3D assets, and part-controllable research systems based on the prototype's needs; record asset provenance and license checks as part of the import step.
-- For procedural worlds, start with reproducible seeds, terrain, chunk continuity, resource placement, and reachability tests. Keep worldbuilding choices separate from deterministic spatial rules; see [procedural-world-generation](../patterns/procedural-world-generation.md).
+- For procedural worlds, start with repeatable seeds, terrain, chunk edges, resource placement, and path checks. Keep world ideas apart from fixed map rules. See [procedural-world-generation](../patterns/procedural-world-generation.md).
 
 ## Open questions
 

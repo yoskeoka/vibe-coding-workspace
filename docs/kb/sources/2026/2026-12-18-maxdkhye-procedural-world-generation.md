@@ -18,21 +18,23 @@ related_pages:
 
 ## Summary
 
-The post frames procedural content generation as storing the rules that create a world, rather than hand-authoring every location. It introduces three building blocks:
+The post presents procedural content generation as rules that build the world. This avoids hand-making each place. It names three core methods:
 
-- Continuous noise such as Perlin or Simplex for terrain values that vary smoothly across nearby positions; combining scales and environmental rules can define terrain and biome regions.
-- Wave Function Collapse (WFC) for placing tiles under local adjacency constraints. The author cautions that satisfying local rules does not guarantee a globally reachable or playable result.
-- Chunk streaming for loading and unloading nearby sections of a large world as the player moves.
+- Perlin and Simplex noise give nearby map points similar values. Mix scales and rules for height, heat, and moisture to shape land and biomes.
+- Wave Function Collapse (WFC) places tiles by following neighbor rules. The author warns that local rules do not prove the whole map is reachable or playable.
+- Chunk streaming loads nearby parts of a large map as the player moves. It clears parts that are far away.
 
-The post points to three implementation references: [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse), [FastNoiseLite](https://github.com/Auburn/FastNoiseLite) and its [interactive noise demo](https://auburn.github.io/FastNoiseLite), and [Voxel Tools for Godot](https://github.com/Zylann/godot_voxel).
+The post links to three projects: [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse), [FastNoiseLite](https://github.com/Auburn/FastNoiseLite) and its [noise demo](https://auburn.github.io/FastNoiseLite), and [Voxel Tools for Godot](https://github.com/Zylann/godot_voxel).
 
-For a hybrid design, the author proposes using an LLM to interpret worldbuilding intent and propose regional rules, procedural algorithms to create terrain and layouts under constraints, and the game engine to run and render the result. Automated tests or player agents can then look for unreachable areas, conflicting objectives, and other defects. A first prototype could focus on seeded reproducibility, noise terrain, chunk loading, resource placement, and reachability checks.
+The author also sketches a hybrid design. An LLM reads the world setting and drafts rules for each region. Fixed algorithms build the terrain and map. The game engine runs the world. Tests or player agents then look for blocked areas, broken goals, and other faults.
+
+The first prototype could use fixed seeds and noise terrain. It could load chunks, place resources, and check paths between key places.
 
 ## Workspace relevance
 
-This is a useful starting point for a small world-generation experiment because it separates semantic design from repeatable spatial generation. Keep the algorithm version, seed, and parameters fixed while checking that the same seed reproduces the same world, neighboring chunks join cleanly, objectives remain reachable, and memory and frame time stay within budget. Treat an agent's proposed events or rules as inputs that still need validation; a large map alone does not make a compelling game.
+This is a useful start for a small world-generation test. Keep story choices apart from map rules. Fix the algorithm version, seed, and settings. Check that the same seed makes the same map, chunks join, goals stay reachable, and memory and frame time stay within budget. Validate events or rules from an agent. A large map alone does not make a good game.
 
-The technical descriptions and project recommendations are the author's overview. Verify each library's current capabilities and license in its repository before choosing it for a project.
+The post is the author's overview. Check each project's current features and license before you choose it.
 
 ## Source
 

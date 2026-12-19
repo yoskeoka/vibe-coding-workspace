@@ -10,33 +10,33 @@ sources:
 
 ## Core idea
 
-Store a compact, versioned set of rules and seeds that can create a world. Separate choices that need semantic judgment, such as regional themes and quest intent, from spatial work that should be deterministic, such as terrain values, tile layout, and chunk boundaries.
+Keep the rules and seeds that build each world. Version the generator. Use an AI model to help plan themes and quests. Use fixed code for terrain, tile layout, and chunk edges.
 
 ## Building blocks
 
-- **Continuous noise:** Perlin, Simplex, or other noise functions give neighboring positions related values. Combine scales and explicit rules for height, temperature, or moisture to shape terrain and regions.
-- **Local constraint generation:** Wave Function Collapse chooses tiles while propagating adjacency rules. Local validity does not prove global connectivity, solvability, or a good player experience; run whole-map checks afterward.
-- **Chunk streaming:** Divide the world into loadable regions and prepare nearby chunks around the player. Check that generation is deterministic across chunk boundaries and that load/unload behavior fits the memory budget.
-- **Semantic authoring:** An LLM can propose themes, events, and regional constraints. Serialize and validate these outputs before a deterministic generator consumes them.
+- **Noise:** Perlin or Simplex noise gives nearby map points similar values. Mix scales with height, heat, and rain rules to shape land and biomes.
+- **Tile rules:** Wave Function Collapse places tiles by following neighbor rules. These rules do not prove that the whole map connects or can be won. Test the full map.
+- **Chunks:** Split the map into chunks. Load those near the player and clear far ones. Test that the edges match and memory stays within budget.
+- **World ideas:** An LLM can draft themes, events, and regional rules. Save and check each draft before the generator uses it.
 
 ## Implementations to inspect
 
-The source post points to [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse), [FastNoiseLite](https://github.com/Auburn/FastNoiseLite), and [Voxel Tools for Godot](https://github.com/Zylann/godot_voxel) as concrete research starting points. Check each repository's current capabilities and license before adopting it.
+The post points to [WaveFunctionCollapse](https://github.com/mxgmn/WaveFunctionCollapse), [FastNoiseLite](https://github.com/Auburn/FastNoiseLite), and [Voxel Tools for Godot](https://github.com/Zylann/godot_voxel). Check their current features and license before use.
 
 ## A small experiment
 
-Begin with a fixed generator version and parameters, a reproducible seed, one terrain layer, chunk loading, a simple resource rule, and a reachability check. For each seed, verify:
+Fix the generator version and settings. Use a repeatable seed. Start with one terrain layer, chunk loading, one resource rule, and a path check. For each seed, check:
 
 1. Re-running the same seed produces the same map.
 2. Adjacent chunks agree at their borders.
 3. Start positions, exits, and required objectives remain reachable.
 4. Generation and streaming stay within frame-time and memory limits.
 
-Increase world size or add semantic event generation only after this small loop produces stable, playable spaces. World size is not a substitute for meaningful things to discover.
+Grow the world or add events after this small loop makes stable, playable spaces. A large map still needs things worth finding.
 
 ## Workspace relevance
 
-This pattern gives future game prototypes concrete acceptance checks for generated maps. It also clarifies where an AI model belongs: help author meaning and constraints, while versioned algorithms produce and validate the geometry the game must run.
+This pattern gives game prototypes checks for generated maps. It also sets a clear role for AI. It can help with world ideas and rules. Versioned code builds and tests the map the game runs.
 
 ## Related pages
 
