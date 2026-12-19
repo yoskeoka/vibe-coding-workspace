@@ -46,9 +46,11 @@ sources: []
 - [component-oriented-gameplay](patterns/component-oriented-gameplay.md)
 - [go-transaction-boundaries](patterns/go-transaction-boundaries.md)
 - [go-container-workflows](patterns/go-container-workflows.md)
+- [procedural-world-generation](patterns/procedural-world-generation.md)
 
 ## 最近の更新
 
+- 2026-12-19: procedural world generation、Nano Banana 3 pixel scene 制作、AI 補助 Godot HD-2D workflow の X 投稿3件を取り込み、`procedural-world-generation` pattern を追加し、AI game development と Pixel Art の指針を更新した
 - 2026-12-17: Talos Engine のローンチ投稿と公式 product page を AI 主導のゲームエンジン候補として watch 登録。専用ページを追加し、Godot と AI game development に beta、platform、license、未検証 benchmark の注意点を反映した
 - 2026-11-28: CubePart、Claude Code Game Studios、Kenney、React `useActionState` 記事を取り込み、AI game development を更新し、検証上の注意を含む React Form Actions ページを追加した
 

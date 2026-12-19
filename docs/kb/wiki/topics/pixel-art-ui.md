@@ -1,12 +1,13 @@
 ---
 title: Pixel Art UI
-last_reviewed: 2026-05-19
+last_reviewed: 2026-12-19
 status: seed
 sources:
   - ../../sources/2026/2026-04-11-phaser-pixui.md
   - ../../sources/2026/2026-05-15-npaka-agent-sprite-forge.md
   - ../../sources/2026/2026-05-16-gigazine-sprite-fusion-pixel-snapper.md
   - ../../sources/2026/2026-11-28-hugo-dz-spritefusion-pixel-snapper-repo.md
+  - ../../sources/2026/2026-12-17-cayden970207-nano-banana-isometric-pixel-scenes.md
 ---
 
 # Pixel Art UI
@@ -23,6 +24,7 @@ Pixel-art-specific UI tooling is worth tracking because generic UI stacks often 
 
 ## Reusable anchors
 
+- Cayden's `nb3-pixel-scene-craft` records a scene-generation workflow with separate greybox, style-seed, overlapping-tile, seam-repair, and furniture-patch stages. Define navigation, occlusion, and scale before generating the art.
 - `PixUI` remains the main UI-specific reference for Phaser-side widget work.
 - `Agent Sprite Forge` is relevant when a prototype needs pixel-adjacent sprites, maps, or prop packs generated fast enough to unblock implementation.
 - `Sprite Fusion Pixel Snapper` is the post-processing anchor when AI outputs are visually close but fail actual grid or palette discipline.

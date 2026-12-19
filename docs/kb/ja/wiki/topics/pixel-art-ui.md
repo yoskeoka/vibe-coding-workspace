@@ -1,11 +1,12 @@
 ---
 title: ピクセルアート UI
-last_reviewed: 2026-05-19
+last_reviewed: 2026-12-19
 status: seed
 sources:
   - ../../sources/2026/2026-04-11-phaser-pixui.md
   - ../../sources/2026/2026-05-15-npaka-agent-sprite-forge.md
   - ../../sources/2026/2026-05-16-gigazine-sprite-fusion-pixel-snapper.md
+  - ../../sources/2026/2026-12-17-cayden970207-nano-banana-isometric-pixel-scenes.md
 ---
 
 # ピクセルアート UI
@@ -22,6 +23,7 @@ pixel-art に特化した UI tooling は追っておく価値がある。汎用 
 
 ## 再利用できるアンカー
 
+- Cayden の `nb3-pixel-scene-craft` は、greybox、style seed、重ねた tile、seam 修正、家具 patch に工程を分け、大きな場面を作る workflow を記録している。art だけでなく navigation、遮蔽、scale も画像生成前に決める。
 - `PixUI` は引き続き Phaser 側の widget work の主 anchor である。
 - `Agent Sprite Forge` は、sprite、map、prop pack を素早く用意して prototype を前に進めるときの anchor になる。
 - `Sprite Fusion Pixel Snapper` は、AI 出力が惜しいが grid / palette の規律を満たしていないときの post-processing anchor になる。
