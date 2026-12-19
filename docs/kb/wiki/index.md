@@ -46,9 +46,11 @@ This is the compiled wiki for `vibe-coding-workspace`.
 - [component-oriented-gameplay](patterns/component-oriented-gameplay.md)
 - [go-transaction-boundaries](patterns/go-transaction-boundaries.md)
 - [go-container-workflows](patterns/go-container-workflows.md)
+- [procedural-world-generation](patterns/procedural-world-generation.md)
 
 ## Recent ingests
 
+- 2026-12-19: added three X posts on procedural worlds, Nano Banana 3 pixel scenes, and an AI-built Godot game. Added a world-generation pattern and updated related game pages.
 - 2026-12-17: added Talos Engine's launch post and official product pages as a watch-level AI-led game-engine candidate; created a tool page and linked it from Godot and AI game-development guidance with beta, platform, license, and benchmark caveats
 - 2026-11-28: added CubePart, Claude Code Game Studios, Kenney, and a React `useActionState` article; updated AI game-development guidance and added a React Form Actions topic with verification notes
 

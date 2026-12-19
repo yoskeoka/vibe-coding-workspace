@@ -7,6 +7,7 @@ sources: []
 
 # ナレッジベースログ
 
+- 2026-12-19: procedural world generation、Nano Banana 3 pixel scene、AI 補助 Godot HD-2D に関する X 投稿3件を取り込み、`procedural-world-generation` pattern を追加し、AI game development と Pixel Art の指針を更新した
 - 2026-12-17: Talos Engine のローンチ投稿と公式 product page を、AI 主導のゲームエンジン候補として watch 登録。tool page を追加し、Godot と AI game development の指針に early beta、platform、license、未検証 benchmark の注意を反映した
 - 2026-04-11: `docs/kb/` の初期構成、schema、ingest guide、初期 source note、topic page、project page、tool page、MkDocs config、Pages 公開フローを追加
 - 2026-04-11: Karpathy の `LLM Knowledge Bases` X 投稿、`llm-wiki` gist、Classmethod 記事を再取り込みし、`Obsidian`、`Obsidian Web Clipper`、`Mem0`、`pgvector`、`/kb-compile`、`index.md`、`log.md` といった concrete anchor を残すよう compiled page を更新した
