@@ -1,6 +1,6 @@
 ---
 title: AI-Assisted Game Development
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-20
 status: seed
 sources:
   - ../../sources/2026/2026-03-10-munimaru-component-oriented-gameplay.md
@@ -17,6 +17,10 @@ sources:
   - ../../sources/2026/2026-11-28-kenney-game-assets.md
   - ../../sources/2026/2026-12-17-sean-pinnock-talos-engine-launch.md
   - ../../sources/2026/2026-12-17-talos-engine-official-site.md
+  - ../../sources/2026/2026-12-20-maxdkhye-godot-mcp-native.md
+  - ../../sources/2026/2026-12-20-maxdkhye-dotomata-pixel-sprite-pipeline.md
+  - ../../sources/2026/2026-12-20-maxdkhye-ultragamestudio.md
+  - ../../sources/2026/2026-12-20-theozguratillay-game-development-resource-directory.md
   - ../../sources/2026/2026-05-30-npaka-codex-agent-sprite-forge-action-game.md
 ---
 
@@ -45,6 +49,10 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - `Kenney` provides a broad catalog of free game assets, tools, and starter kits for rapid prototyping. Confirm the license for each asset pack before shipping.
 - `Talos Engine` is a watch-level engine candidate for agent-led game development: deterministic replay, headless parallel runs, and engine-inspection tools are intended to shorten the agent's edit-test loop. Its launch benchmarks are author-reported, and the current invite-only beta, beta-marked 2D features, limited export targets, and non-public source should be checked against each project's needs.
 - npaka's Phaser action-game walkthrough adds a concrete iteration sequence from image-guided generation through level geometry, enemies, UI, a map editor, and audio. It highlights checking editor/runtime parity and save behavior, and reviewing generated walk cycles for repeated leading-foot poses.
+- Godot-MCP-Native is an engine-integration candidate for letting an agent inspect or change Godot project content directly; confirm current engine compatibility, supported operations, and permissions before use.
+- Dotomata makes sprite generation more reproducible by checking geometry, palette, alignment, and frame rules, then rebuilding from saved sources. Keep animation readability and engine-import review as separate checks.
+- UltraGameStudio proposes a single workflow for game code, generated assets, engine tasks, and multi-agent coordination. Treat its advertised breadth as a candidate to inspect, not proof that each engine route is production-ready.
+- A game-development resource directory adds practical references for pathfinding, shaders, UI research, level editing, sound, accessibility, and postmortems. Counts change, and individual asset licenses still need checking.
 
 ## Reusable pattern
 
@@ -59,6 +67,7 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - For narrative-heavy prototypes, keep the authoring loop plain-text-searchable and add automated checks before launch. `Ink` is the concrete reference from `Esoteric Ebb`, with `Yarn Spinner`, `Arcweave`, and `articy:draft` worth comparing.
 - For asset-starved prototypes, treat `generate -> local cleanup -> engine export` as its own milestone. Fast asset generation only helps if the outputs can actually enter the runtime without manual salvage work.
 - Choose pre-made assets, generated 2D/3D assets, and part-controllable research systems based on the prototype's needs; record asset provenance and license checks as part of the import step.
+- For generated animated sprites, make production rules executable where possible: check frame count, dimensions, alignment, palette, and reproducible rebuilds, then inspect the animation in motion.
 
 ## Open questions
 

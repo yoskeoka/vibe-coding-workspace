@@ -1,6 +1,6 @@
 ---
 title: AI 補助ゲーム開発
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-20
 status: seed
 sources:
   - ../../sources/2026/2026-03-10-munimaru-component-oriented-gameplay.md
@@ -17,6 +17,10 @@ sources:
   - ../../sources/2026/2026-11-28-kenney-game-assets.md
   - ../../sources/2026/2026-12-17-sean-pinnock-talos-engine-launch.md
   - ../../sources/2026/2026-12-17-talos-engine-official-site.md
+  - ../../sources/2026/2026-12-20-maxdkhye-godot-mcp-native.md
+  - ../../sources/2026/2026-12-20-maxdkhye-dotomata-pixel-sprite-pipeline.md
+  - ../../sources/2026/2026-12-20-maxdkhye-ultragamestudio.md
+  - ../../sources/2026/2026-12-20-theozguratillay-game-development-resource-directory.md
 ---
 
 # AI 補助ゲーム開発
@@ -44,6 +48,11 @@ sources:
 - `Kenney` は prototype 用の無料 game asset、tool、starter kit のカタログを提供する。公開する素材は個別 pack の license を確認する。
 - `Talos Engine` は agent 主導の game 開発向け watch 段階の engine 候補である。決定論的 replay、headless 並列実行、engine 内部の確認 tool により、agent の edit-test loop を短くする狙いがある。ローンチ時の benchmark は作者の報告であり、現行の招待制 beta、beta 表示の2D feature、限定的な export target、非公開 source が各 project の要件に合うかを確認する。
 
+- Godot-MCP-Native は agent が Godot project を直接確認・変更する engine integration 候補である。導入前に対応する Godot version、tool、operation permission を確かめる。
+- Dotomata は生成した character image から、寸法、palette、足位置、frame rule を検査できる animation sheet を作る例である。build の再現性に加えて、animation の見え方や engine import も人が確認する。
+- UltraGameStudio は game code、generated asset、engine task、multi-agent coordination をひとつの workflow にまとめる候補である。宣伝される範囲の広さは、全ての engine route が production-ready であることを示さない。
+- ゲーム開発 resource directory は pathfinding、shader、UI research、level editing、sound、accessibility、postmortem の参照先を増やす。件数は変わるため保存せず、個々の素材 license を確認する。
+
 ## 再利用できるパターン
 
 - まず vertical shooter のように mechanic が明快な小さな genre から始める。
@@ -57,6 +66,7 @@ sources:
 - narrative-heavy な prototype では、authoring loop を plain-text で検索可能にし、launch 前に automated check を入れる。`Esoteric Ebb` の具体参照は `Ink` で、比較候補として `Yarn Spinner`、`Arcweave`、`articy:draft` を残しておく。
 - asset が不足しがちな prototype では、`generate -> local cleanup -> engine export` 自体を 1 つの milestone として扱う。速く生成できても、runtime に入れられなければ value が出ない。
 - 既製素材、生成2D/3D素材、part-controllable な研究系素材を要件に合わせて選び、import 時に出典と license 確認を記録する。
+- generated animation sprite は、frame 数、寸法、alignment、palette、再 build を可能な範囲で機械検査し、最後に動きを再生して確認する。
 
 ## Open questions
 

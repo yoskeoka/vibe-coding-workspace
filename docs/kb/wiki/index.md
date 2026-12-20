@@ -1,6 +1,6 @@
 ---
 title: Workspace Knowledge Base
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-20
 status: seed
 sources: []
 ---
@@ -49,6 +49,7 @@ This is the compiled wiki for `vibe-coding-workspace`.
 
 ## Recent ingests
 
+- 2026-12-20: added five X posts as separate source notes and refreshed agent workflows, game-development, Godot, and pixel-art guidance
 - 2026-12-17: added Talos Engine's launch post and official product pages as a watch-level AI-led game-engine candidate; created a tool page and linked it from Godot and AI game-development guidance with beta, platform, license, and benchmark caveats
 - 2026-11-28: added CubePart, Claude Code Game Studios, Kenney, and a React `useActionState` article; updated AI game-development guidance and added a React Form Actions topic with verification notes
 
