@@ -19,7 +19,7 @@ The most useful workflow notes are no longer only about prompting. They are abou
 - This workspace already uses agent-first development, so operational guidance has direct reuse value.
 - The same repo may need opposite capabilities at different times: strong local privacy boundaries on one task, and strong prose-quality enforcement on another.
 - These sources are useful because they preserve concrete commands, environment variables, and integration loops rather than generic "AI coding is useful" commentary.
-- A Codex video-production post catalogs tools across animation, 3D, editing, speech, and music. Treat this as a discovery list: select tools for one deliverable and test a small end-to-end output before treating the combination as a workflow.
+- A Codex video-production post catalogs HyperFrames, Manim, and MoviePy for motion; ComfyUI, Three.js, Blender MCP, and Wan2.2 for 3D and generation; OpenCut, FFmpeg, and LosslessCut for editing; and Fish Speech, Chatterbox, and AudioCraft for speech and music. Treat this as a discovery list: select tools for one deliverable and test a small end-to-end output before treating the combination as a workflow.
 
 ## Reusable pattern
 

@@ -19,7 +19,7 @@ sources:
 - このワークスペースは agent-first な開発を既に行っているため、運用資料の再利用価値が高い。
 - 同じ repo でも、ある task では local privacy boundary が重要で、別の task では prose quality enforcement が重要になる。
 - これらの source は、generic な感想ではなく、具体 command、environment variable、integration loop を残している点が強い。
-- Codex の動画制作投稿は、animation、3D、編集、speech、music の tool をまとめている。これは discovery list として扱い、1つの成果物に必要なものだけ選び、小さな end-to-end 出力で確認する。
+- Codex の動画制作投稿は、motion 向けの HyperFrames、Manim、MoviePy、3D / generation 向けの ComfyUI、Three.js、Blender MCP、Wan2.2、編集向けの OpenCut、FFmpeg、LosslessCut、speech / music 向けの Fish Speech、Chatterbox、AudioCraft をまとめている。これは discovery list として扱い、1つの成果物に必要なものだけ選び、小さな end-to-end 出力で確認する。
 
 ## 再利用できるパターン
 

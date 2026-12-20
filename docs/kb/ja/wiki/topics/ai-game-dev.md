@@ -51,7 +51,7 @@ sources:
 - Godot-MCP-Native は agent が Godot project を直接確認・変更する engine integration 候補である。導入前に対応する Godot version、tool、operation permission を確かめる。
 - Dotomata は生成した character image から、寸法、palette、足位置、frame rule を検査できる animation sheet を作る例である。build の再現性に加えて、animation の見え方や engine import も人が確認する。
 - UltraGameStudio は game code、generated asset、engine task、multi-agent coordination をひとつの workflow にまとめる候補である。宣伝される範囲の広さは、全ての engine route が production-ready であることを示さない。
-- ゲーム開発 resource directory は pathfinding、shader、UI research、level editing、sound、accessibility、postmortem の参照先を増やす。件数は変わるため保存せず、個々の素材 license を確認する。
+- ゲーム開発 resource directory は、visual / audio asset の Game-icons.net、Lospec、sfxr.me、BeepBox、Freesound、Google Fonts、algorithm・level editing・shader の Red Blob Games、Shadertoy、easings.net、Tiled、Game Programming Patterns、The Book of Shaders、UI research・講演・discovery・accessibility の Game UI Database、Game Developer、GDC Vault、itch.io Jams、SteamDB、Gamalytic、How To Market A Game、Game Accessibility Guidelines をまとめている。件数は変わるため固定せず、attribution と素材ごとの license を確認する。第三者 tracker の販売・収益数値は推定値として扱う。
 
 ## 再利用できるパターン
 

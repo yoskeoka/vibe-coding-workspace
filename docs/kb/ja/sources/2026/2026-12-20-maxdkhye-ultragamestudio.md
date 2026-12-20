@@ -29,7 +29,7 @@ code、asset、test をひとつの production loop にまとめる候補とし�
 ## 検索アンカー
 
 - repository: https://github.com/wellingfeng/UltraGameStudio
-- 投稿内の local development command: npm install、npm run dev
+- repository の Quick Start command: `cd app`、`npm install`、`npm run dev`
 - workflow command: /studio
 - run artifact: .ugs-run/
 

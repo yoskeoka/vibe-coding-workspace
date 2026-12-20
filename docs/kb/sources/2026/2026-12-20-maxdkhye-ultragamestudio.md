@@ -29,7 +29,7 @@ This is a useful candidate to compare against a simpler agent-plus-engine workfl
 ## Retrieval anchors
 
 - Repository: https://github.com/wellingfeng/UltraGameStudio
-- Local development commands shown in the post: npm install, npm run dev
+- Repository Quick Start commands: `cd app`, `npm install`, `npm run dev`
 - Workflow command: /studio
 - Run artifacts: .ugs-run/
 

@@ -52,7 +52,7 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - Godot-MCP-Native is an engine-integration candidate for letting an agent inspect or change Godot project content directly; confirm current engine compatibility, supported operations, and permissions before use.
 - Dotomata makes sprite generation more reproducible by checking geometry, palette, alignment, and frame rules, then rebuilding from saved sources. Keep animation readability and engine-import review as separate checks.
 - UltraGameStudio proposes a single workflow for game code, generated assets, engine tasks, and multi-agent coordination. Treat its advertised breadth as a candidate to inspect, not proof that each engine route is production-ready.
-- A game-development resource directory adds practical references for pathfinding, shaders, UI research, level editing, sound, accessibility, and postmortems. Counts change, and individual asset licenses still need checking.
+- A game-development resource directory groups Game-icons.net, Lospec, sfxr.me, BeepBox, Freesound, and Google Fonts for visual and audio assets; Red Blob Games, Shadertoy, easings.net, Tiled, Game Programming Patterns, and The Book of Shaders for algorithms, level editing, and shaders; and Game UI Database, Game Developer, GDC Vault, itch.io Jams, SteamDB, Gamalytic, How To Market A Game, and Game Accessibility Guidelines for UI research, talks, discovery, and accessibility. Counts change; check attribution and each asset's license, and treat third-party sales and revenue figures as estimates.
 
 ## Reusable pattern
 
