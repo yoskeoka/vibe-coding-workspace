@@ -116,6 +116,28 @@ This execution change defines the required operator-facing touchpoints to align 
 - Impact: listing existing worktrees was unavailable during the task; fresh
   worktree creation and the requested documentation work continued.
 
+### 2026-12-18: `ww list` stalled and `ww remove` rejected a submodule worktree
+
+- Binary: `ww version 0.5.5` at `/home/linuxbrew/.linuxbrew/bin/ww`.
+- Exact commands: `ww list`; `ww remove --repo ai-arena --keep-branch feat/scoped-rust-lint`.
+- Working directory: the workspace root. The target was
+  `.worktrees/ai-arena@feat-scoped-rust-lint`, a clean AI Arena worktree with
+  the `.claude/vendor/workflow` submodule.
+- Expected: list the active worktrees, then remove the target worktree while
+  retaining its branch.
+- Actual: `ww list` produced no stdout or stderr and had not returned after
+  about 40 seconds; it was interrupted with Ctrl+C (exit code 130). `ww remove`
+  failed with `Git cannot remove worktrees containing submodules` and printed
+  a manual `rm -rf` cleanup suggestion.
+- Fallback: `ww remove --repo ai-arena --keep-branch --force
+  feat/scoped-rust-lint` succeeded. No raw Git cleanup was used. The saved
+  implementation commit was preserved and a fresh worktree was created from
+  the updated `main`.
+- Impact: worktree cleanup and recovery took extra steps, but the implementation
+  was not lost and work continued in a fresh worktree.
+
+These entries record observed behavior only; causes and tool-level resolutions
+may remain unknown.
 This records observed behavior only; the cause and resolution are unknown.
 
 ### 2026-12-21: `ww list` hung again at the workspace root
