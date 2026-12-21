@@ -1,6 +1,6 @@
 ---
 title: AI 補助ゲーム開発
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-19
 status: seed
 sources:
   - ../../sources/2026/2026-03-10-munimaru-component-oriented-gameplay.md
@@ -17,6 +17,9 @@ sources:
   - ../../sources/2026/2026-11-28-kenney-game-assets.md
   - ../../sources/2026/2026-12-17-sean-pinnock-talos-engine-launch.md
   - ../../sources/2026/2026-12-17-talos-engine-official-site.md
+  - ../../sources/2026/2026-12-18-maxdkhye-procedural-world-generation.md
+  - ../../sources/2026/2026-12-17-cayden970207-nano-banana-isometric-pixel-scenes.md
+  - ../../sources/2026/2026-12-18-re7-ai-godot-hd2d-game-workflow.md
 ---
 
 # AI 補助ゲーム開発
@@ -43,6 +46,9 @@ sources:
 - `CubePart` は prompt と part schema から複数パーツの3D素材を作り、animation や scripted behavior につなげる研究例である。production pipeline とみなす前に論文・実装の利用可能性を確認する。
 - `Kenney` は prototype 用の無料 game asset、tool、starter kit のカタログを提供する。公開する素材は個別 pack の license を確認する。
 - `Talos Engine` は agent 主導の game 開発向け watch 段階の engine 候補である。決定論的 replay、headless 並列実行、engine 内部の確認 tool により、agent の edit-test loop を短くする狙いがある。ローンチ時の benchmark は作者の報告であり、現行の招待制 beta、beta 表示の2D feature、限定的な export target、非公開 source が各 project の要件に合うかを確認する。
+- Maxdkhye の world-generation 投稿は世界設計と再現可能な map rule を組み合わせる。seed と設定を固定する。map を広げる前に path access と chunk の境界を test する。
+- Cayden の Nano Banana 3 scene Skill は3D greybox から tile 状の pixel art を作る。path、depth、交換できる家具 data を保つ。再利用前に出力と license を確認する。
+- Re7_AI の Godot HD-2D walkthrough は AI code、生成 sprite、Blender MCP、Godot を組み合わせる。spec、asset map、task list、progress log の4ファイルで agent session をつなぐ。2日間という制作期間は作者の報告である。
 
 ## 再利用できるパターン
 
@@ -57,6 +63,7 @@ sources:
 - narrative-heavy な prototype では、authoring loop を plain-text で検索可能にし、launch 前に automated check を入れる。`Esoteric Ebb` の具体参照は `Ink` で、比較候補として `Yarn Spinner`、`Arcweave`、`articy:draft` を残しておく。
 - asset が不足しがちな prototype では、`generate -> local cleanup -> engine export` 自体を 1 つの milestone として扱う。速く生成できても、runtime に入れられなければ value が出ない。
 - 既製素材、生成2D/3D素材、part-controllable な研究系素材を要件に合わせて選び、import 時に出典と license 確認を記録する。
+- procedural world は再現可能な seed、地形、chunk 境界、資源配置、path check から始める。世界の案を固定 map rule と分ける。詳しくは [procedural-world-generation](../patterns/procedural-world-generation.md) を参照。
 
 ## Open questions
 
@@ -77,3 +84,4 @@ sources:
 - [reversi-adventure](../projects/reversi-adventure.md)
 - [branching-narrative-authoring](../patterns/branching-narrative-authoring.md)
 - [component-oriented-gameplay](../patterns/component-oriented-gameplay.md)
+- [procedural-world-generation](../patterns/procedural-world-generation.md)
