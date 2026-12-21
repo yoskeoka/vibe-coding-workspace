@@ -1,12 +1,13 @@
 ---
 title: ピクセルアート UI
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-20
 status: seed
 sources:
   - ../../sources/2026/2026-04-11-phaser-pixui.md
   - ../../sources/2026/2026-05-15-npaka-agent-sprite-forge.md
   - ../../sources/2026/2026-05-16-gigazine-sprite-fusion-pixel-snapper.md
   - ../../sources/2026/2026-12-17-cayden970207-nano-banana-isometric-pixel-scenes.md
+  - ../../sources/2026/2026-12-20-maxdkhye-dotomata-pixel-sprite-pipeline.md
 ---
 
 # ピクセルアート UI
@@ -28,6 +29,8 @@ pixel-art に特化した UI tooling は追っておく価値がある。汎用 
 - `Agent Sprite Forge` は、sprite、map、prop pack を素早く用意して prototype を前に進めるときの anchor になる。
 - `Sprite Fusion Pixel Snapper` は、AI 出力が惜しいが grid / palette の規律を満たしていないときの post-processing anchor になる。
 
+- Dotomata は、生成した character concept から body part と motion template を再利用して、検査付きの animation sheet を作る参照例である。寸法、palette、frame の build check は使えるが、動きの見え方は別途確認する。
+
 ## 実務ルール
 
 生成した pixel art は prompt の結果ではなく pipeline として扱う。
@@ -35,6 +38,7 @@ pixel-art に特化した UI tooling は追っておく価値がある。汎用 
 - candidate asset を生成する
 - transparency、alignment、slicing を整える
 - 必要なら real pixel grid に snap し、palette noise を減らす
+- animation sheet は build 時に frame 数、足位置、palette、cell 境界も検査する
 - その上で、UI や prototype art として十分かを評価する
 
 ## 関連ページ

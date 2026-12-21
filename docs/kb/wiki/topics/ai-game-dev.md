@@ -1,6 +1,6 @@
 ---
 title: AI-Assisted Game Development
-last_reviewed: 2026-12-19
+last_reviewed: 2026-12-20
 status: seed
 sources:
   - ../../sources/2026/2026-03-10-munimaru-component-oriented-gameplay.md
@@ -20,6 +20,10 @@ sources:
   - ../../sources/2026/2026-12-18-maxdkhye-procedural-world-generation.md
   - ../../sources/2026/2026-12-17-cayden970207-nano-banana-isometric-pixel-scenes.md
   - ../../sources/2026/2026-12-18-re7-ai-godot-hd2d-game-workflow.md
+  - ../../sources/2026/2026-12-20-maxdkhye-godot-mcp-native.md
+  - ../../sources/2026/2026-12-20-maxdkhye-dotomata-pixel-sprite-pipeline.md
+  - ../../sources/2026/2026-12-20-maxdkhye-ultragamestudio.md
+  - ../../sources/2026/2026-12-20-theozguratillay-game-development-resource-directory.md
   - ../../sources/2026/2026-05-30-npaka-codex-agent-sprite-forge-action-game.md
 ---
 
@@ -51,6 +55,10 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - Maxdkhye's world-generation post pairs world design with repeatable map rules. Fix seeds and settings. Test path access and chunk edges before growing the map.
 - Cayden's Nano Banana 3 scene Skill uses a 3D greybox to make tiled pixel art. It keeps path, depth, and replaceable furniture data. Check the result and license before reuse.
 - Re7_AI's Godot HD-2D walkthrough joins AI-written code, generated sprites, Blender MCP, and Godot. Four project files help each agent session: a spec, asset map, task list, and progress log. The two-day claim comes from the author.
+- Godot-MCP-Native is an engine-integration candidate for letting an agent inspect or change Godot project content directly; confirm current engine compatibility, supported operations, and permissions before use.
+- Dotomata makes sprite generation more reproducible by checking geometry, palette, alignment, and frame rules, then rebuilding from saved sources. Keep animation readability and engine-import review as separate checks.
+- UltraGameStudio proposes a single workflow for game code, generated assets, engine tasks, and multi-agent coordination. Treat its advertised breadth as a candidate to inspect, not proof that each engine route is production-ready.
+- A game-development resource directory groups Game-icons.net, Lospec, sfxr.me, BeepBox, Freesound, and Google Fonts for visual and audio assets; Red Blob Games, Shadertoy, easings.net, Tiled, Game Programming Patterns, and The Book of Shaders for algorithms, level editing, and shaders; and Game UI Database, Game Developer, GDC Vault, itch.io Jams, SteamDB, Gamalytic, How To Market A Game, and Game Accessibility Guidelines for UI research, talks, discovery, and accessibility. Counts change; check attribution and each asset's license, and treat third-party sales and revenue figures as estimates.
 
 ## Reusable pattern
 
@@ -66,6 +74,7 @@ The `Esoteric Ebb` postmortem adds a non-agentic but important production signal
 - For asset-starved prototypes, treat `generate -> local cleanup -> engine export` as its own milestone. Fast asset generation only helps if the outputs can actually enter the runtime without manual salvage work.
 - Choose pre-made assets, generated 2D/3D assets, and part-controllable research systems based on the prototype's needs; record asset provenance and license checks as part of the import step.
 - For procedural worlds, start with repeatable seeds, terrain, chunk edges, resource placement, and path checks. Keep world ideas apart from fixed map rules. See [procedural-world-generation](../patterns/procedural-world-generation.md).
+- For generated animated sprites, make production rules executable where possible: check frame count, dimensions, alignment, palette, and reproducible rebuilds, then inspect the animation in motion.
 
 ## Open questions
 
