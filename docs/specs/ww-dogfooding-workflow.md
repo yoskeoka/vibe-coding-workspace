@@ -138,3 +138,21 @@ This execution change defines the required operator-facing touchpoints to align 
 
 These entries record observed behavior only; causes and tool-level resolutions
 may remain unknown.
+This records observed behavior only; the cause and resolution are unknown.
+
+### 2026-12-21: `ww list` hung again at the workspace root
+
+- Binary: `ww version 0.5.5` at `/home/linuxbrew/.linuxbrew/bin/ww`.
+- Exact command: `ww list`.
+- Working directory and target repo: the workspace root at
+  `/home/yoske/src/github.com/yoskeoka/vibe-coding-workspace`.
+- Expected: list active worktrees and return.
+- Actual: two invocations produced no stdout or stderr and did not exit after
+  more than 30 seconds and 15 seconds respectively. Both were interrupted with
+  Ctrl+C (exit code 130).
+- Fallback: `ww create -q fix/kb-pr-204-conflict-resolution` and `ww cd
+  fix/kb-pr-204-conflict-resolution` both succeeded. Git fetch, pull, and merge
+  commands were used to synchronize and resolve PR #204; no raw Git worktree
+  creation or navigation fallback was needed.
+- Impact: the active-worktree listing was unavailable, but the required fresh
+  worktree could be created and used.

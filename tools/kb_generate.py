@@ -80,6 +80,7 @@ NAV_PATHS = {
         "wiki/patterns/component-oriented-gameplay.md",
         "wiki/patterns/go-transaction-boundaries.md",
         "wiki/patterns/go-container-workflows.md",
+        "wiki/patterns/procedural-world-generation.md",
     ],
     "projects": [
         "wiki/projects/ww.md",

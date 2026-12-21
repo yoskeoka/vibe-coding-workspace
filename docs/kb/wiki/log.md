@@ -1,12 +1,14 @@
 ---
 title: Knowledge Base Log
-last_reviewed: 2026-12-17
+last_reviewed: 2026-12-20
 status: seed
 sources: []
 ---
 
 # Knowledge Base Log
 
+- 2026-12-20: ingested five X posts as separate sources: a Codex video-tool directory, Godot-MCP-Native, Dotomata, UltraGameStudio, and a game-development resource directory; updated agent workflows, AI game development, Godot, and Pixel Art UI
+- 2026-12-19: added three X posts on procedural worlds, Nano Banana 3 pixel scenes, and an AI-built Godot game. Added a world-generation pattern and updated related game pages.
 - 2026-12-17: added Talos Engine's launch post and official product pages as a watch-level AI-led game-engine candidate; created a tool page and linked it from Godot and AI game-development guidance, preserving the early-beta, platform, license, and unverified benchmark caveats
 - 2026-11-28: added CubePart, Claude Code Game Studios, Kenney, and BRSF's React `useActionState` article; checked the React examples against official docs, created a React Form Actions topic, and refreshed AI game-development guidance
 
